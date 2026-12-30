@@ -1,0 +1,6 @@
+{
+  "name": "Take Two",
+  "description": "A private browser rehearsal studio to practice difficult conversations, rewind a single sentence, compare takes side by side, and switch seats to hear your own words from the other chair.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
